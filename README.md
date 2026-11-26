@@ -1,4 +1,4 @@
-# 📸 SnapQuest — Daily One Photo Challenge
+#  SnapQuest — Daily One Photo Challenge
 
 [![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
 [![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
@@ -9,27 +9,27 @@
 
 ---
 
-## 🌟 Key Features
+##  Key Features
 
-- ⏳ **Daily One Photo Challenge**: Enforces a strict one-photo-per-day rule per user, prompting creativity and authentic storytelling.
-- 🔔 **Scheduled Daily Reminders**: Integrated with Android `AlarmManager` and `BroadcastReceiver` to remind users each day to complete their daily quest.
-- 🔐 **Authentication System**:
+-  **Daily One Photo Challenge**: Enforces a strict one-photo-per-day rule per user, prompting creativity and authentic storytelling.
+-  **Scheduled Daily Reminders**: Integrated with Android `AlarmManager` and `BroadcastReceiver` to remind users each day to complete their daily quest.
+-  **Authentication System**:
   - Email & Password Registration & Login.
   - Google Sign-In integration using Google Play Services.
-- 📰 **Interactive Social Feed**:
+-  **Interactive Social Feed**:
   - Explore daily uploads from the community.
   - Real-time like counts and interactive engagement.
   - View post details including username, caption, and timestamp.
-- 🔍 **User Search & Discovery**: Search and discover other creators and browse their daily captures.
-- 👤 **User Profiles**: Manage personal information, view past daily submissions, and track daily activity.
-- ☁️ **Hybrid Cloud Architecture**:
+-  **User Search & Discovery**: Search and discover other creators and browse their daily captures.
+-  **User Profiles**: Manage personal information, view past daily submissions, and track daily activity.
+-  **Hybrid Cloud Architecture**:
   - **Firebase Firestore** for fast, real-time metadata storage, queries, and authentication.
   - **Supabase Cloud Storage** for high-resolution image hosting and retrieval.
-- ⚡ **Optimized Media Loading**: Powered by **Glide** for smooth image caching and efficient memory management.
+-  **Optimized Media Loading**: Powered by **Glide** for smooth image caching and efficient memory management.
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+##  Tech Stack & Architecture
 
 | Layer | Technology / Library |
 | :--- | :--- |
@@ -46,7 +46,7 @@
 
 ---
 
-## 📁 Project Directory Structure
+##  Project Directory Structure
 
 ```text
 SnapQuest/
@@ -75,7 +75,7 @@ SnapQuest/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -107,7 +107,7 @@ SnapQuest/
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Zeenat Riaz**
 - Final Year Project (FYP) — Department of Computer Science
