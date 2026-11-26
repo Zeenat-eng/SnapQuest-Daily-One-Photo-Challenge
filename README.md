@@ -103,7 +103,7 @@ SnapQuest/
 
 4. **Run the Application:**
    - Connect your Android device via USB debugging or start an Android Emulator.
-   - Click the green **Run (▶)** button or press `Shift + F10`.
+   - Click the green **Run** button or press `Shift + F10`.
 
 ---
 
