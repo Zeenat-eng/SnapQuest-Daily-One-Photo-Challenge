@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@drawable/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="SnapQuest"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="@color/design_default_color_primary_variant"
+        android:gravity="center"
+        android:layout_marginBottom="70dp"
+        android:drawableRight="@drawable/linked_camera_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:drawablePadding="5dp"/>
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:padding="12dp"
+        android:drawableLeft="@drawable/mail_24dp_1f1f1f_fill0_wght400_grad0_opsz24__1_"
+        android:drawablePadding="5dp"/>
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:layout_marginTop="12dp"
+        android:padding="12dp"
+        android:drawableLeft="@drawable/lock_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+        android:drawablePadding="5dp"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:layout_marginTop="20dp"/>
+
+    <TextView
+        android:id="@+id/tvGoToSignup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Don't have an account? Sign Up"
+        android:textColor="#0000FF"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

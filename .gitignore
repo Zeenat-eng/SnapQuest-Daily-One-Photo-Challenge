@@ -1,0 +1,29 @@
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Local configuration
+local.properties
+
+# Signing keys
+*.jks
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Firebase private credentials
+service-account*.json
+*serviceAccount*.json
+
+# Secrets and environment files
+.env
+.env.*
+secrets/

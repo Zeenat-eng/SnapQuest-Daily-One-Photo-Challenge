@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "799985193776",
+    "firebase_url": "https://snapquest-16fdb-default-rtdb.firebaseio.com",
+    "project_id": "snapquest-16fdb",
+    "storage_bucket": "snapquest-16fdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799985193776:android:50fba1f6aafb12c4276ef5",
+        "android_client_info": {
+          "package_name": "com.example.snapquest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "799985193776-fdc3j6cd659kmo64dt7eu5htpia4c86t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.snapquest",
+            "certificate_hash": "25f18dd8f2f58d48937122c37abcc91ce702e1ec"
+          }
+        },
+        {
+          "client_id": "799985193776-2ekcs1ltcfrlhi3mme7tel2c52areflp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJEp6frU-sxRkLCGn2MvbbzREyTrKichI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "799985193776-2ekcs1ltcfrlhi3mme7tel2c52areflp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
